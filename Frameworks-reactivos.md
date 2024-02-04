@@ -12,11 +12,15 @@ __Frameworks (en diferentes lenguajes)__
 
 * __JavaScript__
 
+
+
 1. __React:__ Es una biblioteca desarrollada por Facebook para la creación de interfaces de usuario interactivas y componentes reutilizables en aplicaciones web. Utiliza un Virtual DOM para optimizar el rendimiento de las actualizaciones de la interfaz de usuario y JSX para escribir código HTML dentro de JavaScript. También sigue un flujo de datos unidireccional y tiene una comunidad activa y abundantes recursos y bibliotecas de terceros.
 
 2. __Angular:__ Angular es un framework desarrollado por Google para la construcción de aplicaciones web de una sola página (SPA) y aplicaciones web en general. Divide la interfaz de usuario en componentes reutilizables y utiliza TypeScript, un superset de JavaScript que agrega tipado estático. También incluye un sistema de inyección de dependencias y un enrutador incorporado para gestionar la navegación en la aplicación.
 
 3. __Vue.js:__ Vue.js es un framework progresivo que puedes usar de manera incremental en tus proyectos. Permite crear interfaces de usuario reactivas y dinámicas de manera sencilla y ofrece una sintaxis clara y concisa llamada «Directivas» que permite incorporar lógica de presentación directamente en el HTML.
+
+***
 
 * __Pynthon__
 
@@ -28,6 +32,8 @@ __Frameworks (en diferentes lenguajes)__
 
 4. __Tornado:__ Es un framework web asincrónico que permite desarrollar aplicaciones reactivas de alta velocidad. Utiliza el patrón de eventos y proporciona una interfaz de programación simple y escalable.
 
+***
+
 * __Scala__
 
 1. __Play Framework:__ Proporciona una arquitectura de programación reactiva y basada en eventos que permite a los desarrolladores construir aplicaciones interactivas y basadas en datos en tiempo real. Proporciona un conjunto de herramientas y características para la creación de aplicaciones web, incluyendo un servidor HTTP, un mecanismo de enrutamiento potente, y una arquitectura basada en componentes.
@@ -36,11 +42,16 @@ __Frameworks (en diferentes lenguajes)__
 
 3. __Lagom:__ Es un marco para la construcción de sistemas flexibles, resilientes y receptivos. Es un marco de código abierto mantenido por Lightbend que ofrece bibliotecas y entornos de desarrollo para construir sistemas basados en microservicios reactivos.
 
+***
+
 * __PHP__
+
 
 1. __Laravel:__ Es un marco de desarrollo web de código abierto para PHP que utiliza una sintaxis limpia y expresiva. Incluye Eloquent, un ORM que facilita la interacción con bases de datos SQL, y proporciona un sistema de enrutamiento potente y fácil de usar. Ofrece una amplia gama de herramientas para la autenticación de usuarios como  la protección contra amenazas de seguridad comunes como la inyección SQL y XSS.
 
 2. __Symfony:__ Es un marco de desarrollo web de código abierto en PHP que se basa en un conjunto de componentes independientes que pueden ser utilizados de manera aislada en proyectos PHP. Proporciona un sistema de enrutamiento flexible y se integra bien con Doctrine, un ORM que facilita la interacción con bases de datos SQL. También utiliza el motor de plantillas Twig que permite crear vistas de manera eficiente y reutilizable. 
+
+***
 
 * __C#__
 
